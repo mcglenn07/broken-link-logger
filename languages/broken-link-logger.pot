@@ -1,0 +1,199 @@
+# Copyright (C) 2026 Mc Glenn Tangalin
+# This file is distributed under the GPL2.
+msgid ""
+msgstr ""
+"Project-Id-Version: 404 & Broken Link Logger 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/mcglenn07/broken-link-logger/issues\n"
+"POT-Creation-Date: 2026-06-30T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: broken-link-logger\n"
+
+#: class.bll-settings.php:72
+msgid "Broken Link Logger Settings"
+msgstr ""
+
+#: class.bll-settings.php:73
+msgid "Broken Link Logger"
+msgstr ""
+
+#: class.bll-settings.php:91
+msgid "Settings saved."
+msgstr ""
+
+#: class.bll-settings.php:114
+msgid "What gets logged"
+msgstr ""
+
+#: class.bll-settings.php:121
+msgid "Ignore logged-in users"
+msgstr ""
+
+#: class.bll-settings.php:132
+msgid "Ignore known bots"
+msgstr ""
+
+#: class.bll-settings.php:143
+msgid "Retention (days)"
+msgstr ""
+
+#: class.bll-settings.php:154
+msgid "Ignore URL patterns"
+msgstr ""
+
+#: class.bll-settings.php:177
+msgid "Don't log 404s hit while logged in (recommended — avoids logging your own admin/editing noise)."
+msgstr ""
+
+#: class.bll-settings.php:194
+msgid "Skip requests from common crawler/bot User-Agents."
+msgstr ""
+
+#: class.bll-settings.php:213
+msgid "Hits not seen again within this many days are auto-deleted. 0 = keep forever."
+msgstr ""
+
+#: class.bll-settings.php:229
+msgid "One pattern per line. \"*\" matches anything, e.g. /wp-content/uploads/*"
+msgstr ""
+
+#: admin/class.bll-admin.php:32
+msgid "404 & Broken Link Logger"
+msgstr ""
+
+#: admin/class.bll-admin.php:33
+msgid "Broken Links"
+msgstr ""
+
+#: admin/class.bll-admin.php:135
+msgid "Logged 404 entry deleted."
+msgstr ""
+
+#: admin/class.bll-admin.php:136
+msgid "Marked as resolved."
+msgstr ""
+
+#: admin/class.bll-admin.php:137
+msgid "Redirect saved — future visitors will be sent straight to the new URL."
+msgstr ""
+
+#: admin/class.bll-admin.php:153
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: admin/class.bll-admin.php:165
+msgid "That logged 404 no longer exists."
+msgstr ""
+
+#: admin/class.bll-admin.php:190 admin/class.bll-admin.php:234
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: admin/class.bll-admin.php:199
+msgid "Please provide a valid redirect target (a site-relative path starting with \"/\" or a full https:// URL)."
+msgstr ""
+
+#: admin/class.bll-list-table.php:33
+msgid "URL"
+msgstr ""
+
+#: admin/class.bll-list-table.php:34
+msgid "Last Referrer"
+msgstr ""
+
+#: admin/class.bll-list-table.php:35
+msgid "Hits"
+msgstr ""
+
+#: admin/class.bll-list-table.php:36
+msgid "First Seen"
+msgstr ""
+
+#: admin/class.bll-list-table.php:37
+msgid "Last Seen"
+msgstr ""
+
+#: admin/class.bll-list-table.php:52 admin/class.bll-list-table.php:100
+msgid "Delete"
+msgstr ""
+
+#: admin/class.bll-list-table.php:53
+msgid "Mark Resolved"
+msgstr ""
+
+#: admin/class.bll-list-table.php:90
+msgid "Resolved"
+msgstr ""
+
+#: admin/class.bll-list-table.php:94
+msgid "Redirect this"
+msgstr ""
+
+#: admin/class.bll-list-table.php:95
+msgid "Visit"
+msgstr ""
+
+#: admin/class.bll-list-table.php:99
+msgid "Delete this logged 404?"
+msgstr ""
+
+#: views/broken-links-page.php:5
+msgid "Every 404 hit on your site, with the option to send visitors straight to a working URL."
+msgstr ""
+
+#: views/broken-links-page.php:10
+msgid "Export CSV"
+msgstr ""
+
+#: views/broken-links-page.php:16
+msgid "Search URLs"
+msgstr ""
+
+#: views/redirect-form.php:2
+msgid "Redirect This URL"
+msgstr ""
+
+#: views/redirect-form.php:8
+#, php-format
+msgid "Send anyone who hits %s straight to a working URL instead."
+msgstr ""
+
+#: views/redirect-form.php:23
+msgid "Broken URL"
+msgstr ""
+
+#: views/redirect-form.php:31
+msgid "Redirect To"
+msgstr ""
+
+#: views/redirect-form.php:35
+msgid "A site-relative path starting with \"/\" or a full https:// URL."
+msgstr ""
+
+#: views/redirect-form.php:39
+msgid "Redirect Type"
+msgstr ""
+
+#: views/redirect-form.php:44
+msgid "301 (Permanent)"
+msgstr ""
+
+#: views/redirect-form.php:49
+msgid "302 (Temporary)"
+msgstr ""
+
+#: views/redirect-form.php:57
+msgid "Save Redirect"
+msgstr ""
+
+#: views/redirect-form.php:62
+msgid "&larr; Back to Broken Links"
+msgstr ""
+
+#: views/settings-page.php:8
+msgid "Save Settings"
+msgstr ""
+

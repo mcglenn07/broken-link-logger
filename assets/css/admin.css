@@ -1,0 +1,30 @@
+/**
+ * Broken Link Logger Plugin — admin screen styles.
+ *
+ * @package Broken_Link_Logger
+ * @version 1.0.0
+ */
+
+.bll-wrap code {
+    word-break: break-all;
+}
+
+.bll-muted {
+    color: #888;
+}
+
+.bll-badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    vertical-align: middle;
+}
+
+.bll-badge-resolved {
+    background: #d4edda;
+    color: #155724;
+}

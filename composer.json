@@ -1,0 +1,24 @@
+{
+    "name": "mcglenn07/broken-link-logger",
+    "description": "Logs 404 hits on a WordPress site and lets you redirect them from the admin in one click.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.9",
+        "wp-coding-standards/wpcs": "^3.1",
+        "phpcompatibility/phpcompatibility-wp": "^2.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "lint": "find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l",
+        "smoke-test": "php tests/run-smoke-tests.php",
+        "cs": "phpcs --standard=phpcs.xml.dist ."
+    }
+}
